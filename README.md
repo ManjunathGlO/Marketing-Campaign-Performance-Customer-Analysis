@@ -126,6 +126,28 @@ Business Insights
         ↓
 Recommendations
 ```
+## Dataset details
+- 1,510 rows — includes 1,500 generated records + 10 duplicates for cleaning practice
+- 10 columns
+- Missing values intentionally included for data-cleaning practice
+- 5 marketing campaigns
+- 5 marketing channels
+-  Customer demographics
+- Impressions, clicks, conversions
+- Revenue per conversion
+- Cost per impression
+---
+## Columns
+- Campaign
+- Channel
+- Customer_ID
+- Age
+- Income
+- Impressions
+- Clicks
+- Conversions
+- Revenue_per_Conversion
+- Cost_per_Impression
 
 ---
 
